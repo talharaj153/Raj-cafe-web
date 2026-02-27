@@ -1,0 +1,545 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f8f8f8;
+}
+
+/* Sliding Offer Strip */
+.offer-strip {
+    background: black;
+    color: white;
+    padding: 6px;
+    font-size: 18px;
+    overflow: visible;
+    white-space: nowrap;
+    animation: slide 20s linear infinite;
+}
+
+@keyframes slide {
+    from { transform: translateX(100%); }
+    to { transform: translateX(-100%); }
+}
+
+/* Navbar */
+.navbar {
+    background: #006241;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.logo img {
+    width: 50px;   /* Bigger logo */
+}
+
+.navbar a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Back Button */
+.back-btn {
+    padding: 10px 40px;
+}
+
+.back-btn button {
+    background: #006241;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+/* Cards */
+.menu-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    width: 220px;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 15px;
+    background: #006241;
+    color: white;
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+/* Order Table */
+.order-table {
+    width: 90%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background: white;
+}
+
+.order-table th, .order-table td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+.order-table th {
+    background: #006241;
+    color: white;
+}
+
+/* Footer */
+footer {
+    background: #006241;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 50px;
+}
+/* ===== STARBUCKS PREMIUM HEADER ===== */
+
+/* OFFER STRIP */
+.sb-offer-strip {
+    background: black;
+    color: #ffcc00;
+    overflow: hidden;
+    white-space: nowrap;
+    padding: 5px 0;
+    font-weight: bold;
+}
+
+.sb-offer-text {
+    display: inline-block;
+    animation: slideOffer 12s linear infinite;
+}
+
+/* Slide Animation */
+@keyframes slideOffer {
+    0% { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+}
+
+/* MAIN HEADER */
+.sb-header {
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Navbar Layout */
+.sb-nav-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+}
+
+/* LOGO BIGGER */
+.sb-logo {
+    display: flex;
+    align-items: center;
+    font-size: 26px;
+    font-weight: bold;
+    color: #00704A;
+}
+
+.sb-logo img {
+    width: 70px;   /* 🔥 increased size */
+    height: 70px;
+    border-radius: 10%;
+    border: 7px solid #00704A;
+    margin-right: 12px;
+}
+
+/* NAV LINKS */
+.sb-nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+    font-size: 16px;
+    position: relative;
+}
+
+.sb-nav a:hover {
+    color: #00704A;
+}
+
+/* Underline Effect */
+.sb-nav a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: #00704A;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+.sb-nav a:hover::after {
+    width: 100%;
+}
+
+/* ORDER BUTTON */
+.sb-btn {
+    background: #00704A;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.sb-btn:hover {
+    background: black;
+    transform: scale(1.05);
+}
+
+/* BACK BUTTON */
+.back-btn {
+    background: black;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 14px;
+    margin: 10px;
+    display: inline-block;
+}
+
+.back-btn:hover {
+    background: #00704A;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .sb-nav {
+        display: none;
+    }
+}
+/* ===== GLOBAL BACKGROUND ===== */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+
+    background: url("images/bg.png") no-repeat center center fixed;
+    background-size: cover;
+}
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.6); /* dark overlay */
+    z-index: -1;
+}
+h1, h2, h3, p, a, span {
+    color: white;
+}
+.card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+/* ===== FORM STYLING ===== */
+
+.form-container {
+    width: 40%;
+    margin: 60px auto;
+    background: rgba(255,255,255,0.1);
+    padding: 30px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    color: white;
+}
+
+form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+form input,
+form textarea,
+form select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+form textarea {
+    resize: none;
+    height: 80px;
+}
+
+.btn-order {
+    margin-top: 20px;
+    padding: 12px;
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+    background: #ff9800;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-order:hover {
+    background: #e68900;
+    transform: scale(1.05);
+}
+
+/* ===== ORDERS TABLE ===== */
+
+.orders-container {
+    width: 80%;
+    margin: 60px auto;
+    color: white;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+}
+
+table th, table td {
+    padding: 12px;
+    text-align: center;
+}
+
+table th {
+    background: #ff9800;
+    color: white;
+}
+
+table tr:nth-child(even) {
+    background: rgba(255,255,255,0.05);
+}
+/* ===== MENU HERO ===== */
+
+.menu-hero {
+    text-align: center;
+    padding: 40px 20px;
+    color: white;
+}
+
+.menu-hero h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.menu-hero p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* Search Box */
+
+#menuSearch {
+    padding: 12px 20px;
+    width: 40%;
+    border-radius: 30px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+}
+
+/* ===== MENU GRID ===== */
+
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    padding: 40px;
+}
+
+/* ===== CARD DESIGN ===== */
+
+.card {
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    overflow: hidden;
+    transition: 0.4s;
+    text-align: center;
+    color: white;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.5);
+}
+
+.img-box {
+    height: 200px;
+    overflow: hidden;
+}
+
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.card:hover img {
+    transform: scale(1.1);
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.price {
+    font-size: 18px;
+    margin: 10px 0;
+    font-weight: bold;
+    color: #ff9800;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #ff9800;
+    color: white;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #e68900;
+    transform: scale(1.05);
+}
+/* ================= HERO SECTION ================= */
+
+.hero-section {
+    height: 80vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url("images/bg.jpg") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.hero-btn {
+    padding: 12px 25px;
+    background: #ff9800;
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: #e68900;
+    transform: scale(1.1);
+}
+
+/* ================= POPULAR SECTION ================= */
+
+.popular-section {
+    padding: 50px 20px;
+    text-align: center;
+    color: white;
+}
+
+/* ================= WHY SECTION ================= */
+
+.why-section {
+    padding: 60px 20px;
+    text-align: center;
+    color: white;
+}
+
+.why-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.why-box {
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    padding: 25px;
+    border-radius: 15px;
+    width: 250px;
+    transition: 0.3s;
+}
+
+.why-box:hover {
+    transform: translateY(-10px);
+    background: rgba(255,255,255,0.2);
+}
